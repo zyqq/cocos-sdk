@@ -21,4 +21,19 @@ export declare class NodeApi {
     * 查询节点
     */
     queryNode(options: TQueryNodeOptions): Promise<CommonResultType<TNodeDetail>>;
+    /**
+     * 批量创建节点
+     */
+    batchCreateNodes(options: {
+        parentPath: string;
+        nodes: Array<{
+            name: string;
+            nodeType?: string;
+            position?: { x: number; y: number; z: number };
+            components?: Array<{ type: string; props?: Record<string, any> }>;
+        }>;
+    }): Promise<CommonResultType<{
+        created: TNodeDetail[];
+        failed: Array<{ name: string; reason: string }>;
+    }>>;
 }
