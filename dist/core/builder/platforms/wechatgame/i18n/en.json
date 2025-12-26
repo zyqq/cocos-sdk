@@ -1,0 +1,16 @@
+{
+    "title": "WeChat Mini Game",
+    "options": {
+        "appid": "AppID",
+        "orientation": "Device Orientation",
+        "separateEngine": "Separate Engine",
+        "subpackages": "Enable Subpackages",
+        "wasmSubpackage": "WASM Subpackage"
+    },
+    "tips": {
+        "appid": "The AppID of WeChat Mini Game, can be obtained from WeChat Mini Program Management Platform",
+        "separateEngine": "Whether to separate the engine code into a separate subpackage",
+        "subpackages": "Whether to enable subpackage loading feature",
+        "wasmSubpackage": "Whether to put WASM files into a separate subpackage"
+    }
+}
