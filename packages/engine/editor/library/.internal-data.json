@@ -524,137 +524,191 @@
   },
   "355259fc-3a13-4fed-b553-a5e2caeb2e75": {
     "url": "db://internal/chunks/deprecated.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "9d86a3e4-ec06-4e51-ba68-45f2b7739fbb": {
     "url": "db://internal/chunks/common/common-define.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e05f440c-0ba5-4c83-a039-5644d248bb87": {
     "url": "db://internal/chunks/legacy/decode-base.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "8daa33da-9438-4294-aace-2a58d1b183ab": {
     "url": "db://internal/chunks/legacy/decode-standard.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "385a7ca1-9421-475c-aa02-38d52ef3ba7f": {
     "url": "db://internal/chunks/legacy/decode.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "84b6c1d8-edf3-4d07-9151-8f7ec568fd69": {
     "url": "db://internal/chunks/legacy/fog-base.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "5915ee07-9b06-4383-9b98-5b292bd116e9": {
     "url": "db://internal/chunks/legacy/fog-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "0bc1a9f5-9282-4192-a0d4-4818568f2b16": {
     "url": "db://internal/chunks/legacy/fog-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f957d7e0-a3eb-480c-b3c6-43a1a5273b71": {
     "url": "db://internal/chunks/legacy/input-standard.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "3b9a2995-9fa1-4862-9bcf-9b6fa2c64bd4": {
     "url": "db://internal/chunks/legacy/input.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4b078b9b-ae79-4653-bc9d-d70e69b49f4b": {
     "url": "db://internal/chunks/legacy/lighting.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "1cd3229a-63b6-438b-88e9-98afa7f1c69e": {
     "url": "db://internal/chunks/legacy/lightingmap-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "d22a3ca1-78fe-442c-a604-0349f5c873f7": {
     "url": "db://internal/chunks/legacy/lightingmap-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "bcff50e8-1d1f-4aea-bd0c-6868a4f2a45b": {
     "url": "db://internal/chunks/legacy/local-batch.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "48359533-f5f1-4346-b242-66597abd9838": {
     "url": "db://internal/chunks/legacy/morph.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "a3c0cc1c-64de-4e52-9698-5f73f8db488e": {
     "url": "db://internal/chunks/legacy/output-standard.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "713f0582-5c82-484f-81f7-5006e5a4f48f": {
     "url": "db://internal/chunks/legacy/output.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "fa7a90a4-9aa6-45b2-ad63-ec46c9826569": {
     "url": "db://internal/chunks/legacy/sh-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ea51061e-deb7-48b9-a35a-c91be103f636": {
     "url": "db://internal/chunks/legacy/sh-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "b2d386c6-615b-4375-accd-574405611e35": {
     "url": "db://internal/chunks/legacy/shading-cluster-additive.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "a70c48b7-cf69-4c97-a857-21149cd71200": {
     "url": "db://internal/chunks/legacy/shading-standard-additive.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "9ae7cfaf-c5cc-4899-95a5-d6e1215c8964": {
     "url": "db://internal/chunks/legacy/shading-standard-base.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f9ba1729-bacf-4e62-8c97-0103d940c464": {
     "url": "db://internal/chunks/legacy/shading-standard.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "bbfd1dfb-8f99-4b68-9aa6-817d5b67096d": {
     "url": "db://internal/chunks/legacy/shading-toon.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "1d68b1b7-2f78-4c24-9f35-b215dc980207": {
     "url": "db://internal/chunks/legacy/shadow-map-base.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "5716d893-2ecc-4110-9291-88b7e939d37d": {
     "url": "db://internal/chunks/legacy/shadow-map-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "b2e7c003-9c9f-40ee-82c6-32d920a759e8": {
     "url": "db://internal/chunks/legacy/shadow-map-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f1e9de44-ca95-48c8-9233-d1b5406ab544": {

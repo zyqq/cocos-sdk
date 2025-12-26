@@ -102,6 +102,7 @@ class McpMiddleware {
      * 注册 mcp tools
      */
     registerDecoratorTools() {
+        console.log('[MCP Debug] toolRegistry keys:', Array.from(decorator_1.toolRegistry.keys()));
         Array.from(decorator_1.toolRegistry.entries()).forEach(([toolName, { target, meta }]) => {
             try {
                 // --- 步骤 A: 构建 Zod Shape ---

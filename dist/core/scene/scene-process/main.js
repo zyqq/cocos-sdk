@@ -1,4 +1,8 @@
 "use strict";
+// Polyfill WebSocket for Node.js environment (scene process)
+const WebSocket = require('ws');
+global.WebSocket = WebSocket;
+
 var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
     if (k2 === undefined) k2 = k;
     var desc = Object.getOwnPropertyDescriptor(m, k);

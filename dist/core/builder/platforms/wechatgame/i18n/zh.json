@@ -1,0 +1,16 @@
+{
+    "title": "微信小游戏",
+    "options": {
+        "appid": "AppID",
+        "orientation": "设备方向",
+        "separateEngine": "分离引擎",
+        "subpackages": "启用分包",
+        "wasmSubpackage": "WASM 分包"
+    },
+    "tips": {
+        "appid": "微信小游戏的 AppID，可在微信小程序管理平台获取",
+        "separateEngine": "是否将引擎代码分离到单独的分包中",
+        "subpackages": "是否启用分包加载功能",
+        "wasmSubpackage": "是否将 WASM 文件放入单独的分包"
+    }
+}

@@ -1,17 +1,21 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.overwriteCommonOptions = exports.PLATFORMS = exports.NATIVE_PLATFORM = void 0;
+exports.overwriteCommonOptions = exports.PLATFORMS = exports.NATIVE_PLATFORM = exports.MINIGAME_PLATFORM = void 0;
 exports.NATIVE_PLATFORM = [
     'android',
     'ios',
     'windows',
     'mac',
 ];
+exports.MINIGAME_PLATFORM = [
+    'wechatgame',
+];
 // 支持的平台数组，顺序将会影响界面的平台排序
 exports.PLATFORMS = [
     ...exports.NATIVE_PLATFORM,
     'web-desktop',
     'web-mobile',
+    ...exports.MINIGAME_PLATFORM,
 ];
 exports.overwriteCommonOptions = [
     'buildPath',
