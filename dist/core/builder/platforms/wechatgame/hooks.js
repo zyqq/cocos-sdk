@@ -65,7 +65,7 @@ async function onBeforeCopyBuildTemplate(options, result) {
     if ((0, fs_extra_1.existsSync)(gameEjsTemplate)) {
         const gameJsContent = await ejs_1.default.renderFile(gameEjsTemplate, {
             applicationJs: './application.js',
-            importMapFile: './import-map.json',
+            importMapFile: './src/import-map.js',
             cocosTemplate: (0, path_1.join)(staticDir, 'cocos-script.ejs'),
             alpha: 'false',
             antialias: 'true',
@@ -93,6 +93,12 @@ async function onBeforeCopyBuildTemplate(options, result) {
         (0, fs_extra_1.outputFileSync)((0, path_1.join)(destDir, 'project.config.json'), JSON.stringify(projectConfig, null, 2), 'utf8');
     }
 
+    // 拷贝 first-screen.js（启动屏脚本）
+    const firstScreenSrc = (0, path_1.join)(staticDir, 'first-screen.js');
+    if ((0, fs_extra_1.existsSync)(firstScreenSrc)) {
+        (0, fs_extra_1.copyFileSync)(firstScreenSrc, (0, path_1.join)(destDir, 'first-screen.js'));
+    }
+
     // 拷贝启动屏图片资源
     const logoSrc = (0, path_1.join)(staticDir, 'logo.png');
     const sloganSrc = (0, path_1.join)(staticDir, 'slogan.png');
@@ -112,6 +118,15 @@ async function onBeforeCopyBuildTemplate(options, result) {
 async function onAfterBuild(options, result) {
     // 处理 settings.json
     (0, fs_extra_1.outputFileSync)(result.paths.settings, JSON.stringify(result.settings, null, options.debug ? 4 : 0));
+    
+    // 将 import-map.json 转换为 import-map.js（微信小游戏 require 不支持直接加载 JSON）
+    const importMapJsonPath = (0, path_1.join)(result.paths.dir, 'src/import-map.json');
+    const importMapJsPath = (0, path_1.join)(result.paths.dir, 'src/import-map.js');
+    if ((0, fs_extra_1.existsSync)(importMapJsonPath)) {
+        const importMapContent = (0, fs_extra_1.readFileSync)(importMapJsonPath, 'utf8');
+        const jsContent = `module.exports = { default: ${importMapContent} };`;
+        (0, fs_extra_1.outputFileSync)(importMapJsPath, jsContent, 'utf8');
+    }
     
     console.log(`[wechatgame] Build completed: ${result.paths.dir}`);
     console.log('[wechatgame] Please use WeChat Developer Tools to open the build output directory');

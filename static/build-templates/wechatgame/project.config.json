@@ -10,7 +10,7 @@
         "useIsolateContext": true
     },
     "compileType": "game",
-    "libVersion": "game",
+    "libVersion": "2.9.14",
     "appid": "",
     "projectname": "",
     "condition": {

@@ -144,6 +144,50 @@ class PluginManager extends events_1.default {
             }
         }
     }
+    /**
+     * 热重载平台配置
+     * 清除 require 缓存并重新扫描平台目录
+     */
+    async reload() {
+        console.log('[PluginManager] Starting hot reload...');
+        // 清除平台相关的 require 缓存
+        for (const root of pluginRoots) {
+            if (!(0, fs_1.existsSync)(root)) {
+                continue;
+            }
+            const dirNames = (0, fs_1.readdirSync)(root);
+            for (const dirName of dirNames) {
+                const platformPath = (0, path_1.join)(root, dirName);
+                // 清除该平台目录下所有模块的缓存
+                Object.keys(require.cache).forEach((key) => {
+                    if (key.startsWith(platformPath)) {
+                        console.log(`[PluginManager] Clearing cache: ${key}`);
+                        delete require.cache[key];
+                    }
+                });
+            }
+        }
+        // 重置内部状态
+        this.bundleConfigs = {};
+        this.commonOptionConfig = {};
+        this.pkgOptionConfigs = {};
+        this.platformConfig = {};
+        this.buildTemplateConfigMap = {};
+        const compsMap = {};
+        this.pkgOptionConfigs = compsMap;
+        this.configMap = JSON.parse(JSON.stringify(compsMap));
+        this.customBuildStages = JSON.parse(JSON.stringify(compsMap));
+        this.builderPathsMap = {};
+        this.customBuildStagesMap = {};
+        this.packageRegisterInfo = new Map();
+        this.platformRegisterInfoPool = new Map();
+        // 重新初始化
+        await this.init();
+        console.log('[PluginManager] Platforms found after reload:', Array.from(this.platformRegisterInfoPool.keys()));
+        // 重新注册所有平台
+        await this.registerAllPlatform();
+        console.log('[PluginManager] Hot reload completed!');
+    }
     async registerAllPlatform() {
         for (const platform of this.platformRegisterInfoPool.keys()) {
             try {

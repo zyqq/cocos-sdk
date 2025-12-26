@@ -272,6 +272,18 @@ function start(alpha, antialias, useWebgl2) {
         window.WebGL2RenderingContext = false;
         gl = window.canvas.getContext("webgl", options);
     }
+    
+    // 保存 WebGL 上下文到全局，供引擎复用
+    window.__gl = gl;
+    // 重写 canvas.getContext，返回已有的 WebGL 上下文
+    const originalGetContext = window.canvas.getContext.bind(window.canvas);
+    window.canvas.getContext = function(type, opts) {
+        if (type === 'webgl' || type === 'webgl2') {
+            return window.__gl;
+        }
+        return originalGetContext(type, opts);
+    };
+    
     initVertexBuffer();
     initProgressVertexBuffer();
     initLogoTexture();

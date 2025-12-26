@@ -8,7 +8,7 @@ const buildTemplateDir = (0, path_1.join)(global_1.GlobalPaths.staticDir, `build
 
 const config = {
     displayName: 'i18n:wechatgame.title',
-    platformType: 'MiniGame',
+    platformType: 'WECHAT',
     doc: 'editor/publish/publish-wechatgame.html',
     hooks: './hooks',
     textureCompressConfig: {

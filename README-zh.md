@@ -61,8 +61,13 @@ cocos import --project ./my-project
 # 显示项目信息
 cocos info --project ./my-project
 
-# 启动 MCP 服务器
+# 启动 MCP 服务器（方式一：CLI 命令）
 cocos start-mcp-server --project ./my-project --port 9527
+
+# 启动 MCP 服务器（方式二：直接运行脚本）
+node dist/mcp/stdio-server.js /path/to/cocos-project 9527
+
+# 重要提示：MCP 服务需要手动启动，IDE 不会自动启动。使用 stdio-server.js 可以避免 WebSocket is not defined 错误。
 
 # 交互式向导
 cocos wizard
@@ -166,6 +171,46 @@ npm run test:all
 
 - [单元测试文档](tests/README.md)
 - [E2E 测试文档](e2e/README.md)
+
+## 🔌 MCP 服务器
+
+MCP (Model Context Protocol) 服务器允许 AI 助手与 Cocos Creator 项目进行交互。
+
+### 启动方式
+
+**方式一：CLI 命令（推荐）**
+
+```bash
+cocos start-mcp-server --project ./my-project --port 9527
+```
+
+**方式二：直接运行脚本**
+
+```bash
+# 使用 stdio-server.js（包含 WebSocket polyfill）
+node dist/mcp/stdio-server.js /path/to/cocos-project 9527
+```
+
+### IDE 集成配置
+
+在 CodeBuddy IDE 中配置 MCP 服务：
+
+```json
+{
+  "cocos-sdk": {
+    "url": "http://localhost:9527/mcp",
+    "timeout": 120000,
+    "transportType": "streamable-http",
+    "description": "Cocos Creator SDK MCP"
+  }
+}
+```
+
+### 注意事项
+
+- MCP 服务需要手动启动，IDE 不会自动启动
+- 启动前确保指定的端口（默认 9527）未被占用
+- 使用 `stdio-server.js` 启动可避免 `WebSocket is not defined` 错误
 
 ## 📖 文档
 

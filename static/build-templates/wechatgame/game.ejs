@@ -1,7 +1,12 @@
 function __initApp () {  // init app
 globalThis.__wxRequire = require;  // FIX: require cannot work in separate engine 
 require('./web-adapter');
+require('./src/polyfills.bundle');
+require('./src/system.bundle');
 const firstScreen = require('./first-screen');
+
+// 获取 canvas 引用
+const canvas = window.canvas;
 
 <%- include(cocosTemplate, {}) %>
 
