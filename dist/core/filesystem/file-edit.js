@@ -11,7 +11,14 @@ exports.queryLinesInFile = queryLinesInFile;
 const fs_1 = __importDefault(require("fs"));
 const os_1 = require("os");
 const readline_1 = __importDefault(require("readline"));
-const replace_in_file_1 = require("replace-in-file");
+// Dynamic import for ESM module
+let replaceInFileModule = null;
+async function getReplaceInFile() {
+    if (!replaceInFileModule) {
+        replaceInFileModule = await import("replace-in-file");
+    }
+    return replaceInFileModule.replaceInFile;
+}
 const path_1 = __importDefault(require("path"));
 const path_2 = require("../base/utils/path");
 const assets_1 = require("../../core/assets");
@@ -189,7 +196,8 @@ async function replaceTextInFile(dbURL, fileType, targetText, replacementText, r
     let count = 0;
     if (regex) {
         // First, count occurrences
-        const results = await (0, replace_in_file_1.replaceInFile)({
+        const replaceInFile = await getReplaceInFile();
+        const results = await replaceInFile({
             files: filename,
             from: new RegExp(targetText, 'g'), // Global replace
             to: replacementText,
@@ -209,7 +217,8 @@ async function replaceTextInFile(dbURL, fileType, targetText, replacementText, r
         throw new Error(`Multiple (${count}) occurrences found. File is not changed.`);
     }
     if (count == 1) {
-        const results = await (0, replace_in_file_1.replaceInFile)({
+        const replaceInFile = await getReplaceInFile();
+        const results = await replaceInFile({
             files: filename,
             from: regex
                 ? new RegExp(targetText, 'g') // Global replace
