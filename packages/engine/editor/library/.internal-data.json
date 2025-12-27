@@ -713,667 +713,933 @@
   },
   "f1e9de44-ca95-48c8-9233-d1b5406ab544": {
     "url": "db://internal/chunks/legacy/skinning.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "31d0a199-05e2-422c-a019-8139a855841c": {
     "url": "db://internal/chunks/legacy/standard-surface-entry.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "60bb7684-4cd7-4d19-96c4-262e12e0b025": {
     "url": "db://internal/chunks/post-process/anti-aliasing.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "7dd16c65-64a1-48c0-a335-f613807810b4": {
     "url": "db://internal/chunks/post-process/fxaa-hq.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "0afb4a28-945f-48ac-91e5-6f483345f8ab": {
     "url": "db://internal/chunks/post-process/fxaa.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "02fb5420-94d8-45e4-95d0-1c3782a91d41": {
     "url": "db://internal/chunks/post-process/pipeline.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ded549ec-b5b6-4d05-ba54-9b3ea427a58c": {
     "url": "db://internal/effects/advanced/common-functions.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "bce797be-05d4-400e-8eb8-f2816147b869": {
     "url": "db://internal/effects/advanced/eye.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "02a04bf3-4c27-4596-81fd-dfc35224f1d1": {
     "url": "db://internal/chunks/builtin/functionalities/fog.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "3adaa06a-e674-487c-9d49-42bc398c255b": {
     "url": "db://internal/chunks/builtin/functionalities/morph-animation.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "92ac3587-8a8c-4405-87b0-5cf026196c64": {
     "url": "db://internal/chunks/builtin/functionalities/probe.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "c8728e39-6dca-4d22-a4ee-cc1aefb0198a": {
     "url": "db://internal/chunks/builtin/functionalities/sh.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "d4c26490-0a2d-4b6a-9a52-55b5741f18a4": {
     "url": "db://internal/chunks/builtin/functionalities/shadow-map.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "80908463-4566-4fdf-9744-775605cd7ab7": {
     "url": "db://internal/chunks/builtin/functionalities/skinning-animation-dqs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "258a17ce-6c50-4e8a-92aa-8ecec1a6af24": {
     "url": "db://internal/chunks/builtin/functionalities/skinning-animation-lbs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "c2885f54-4ff2-4284-8bbc-b77bc71965b4": {
     "url": "db://internal/chunks/builtin/functionalities/world-transform.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "2c3da5b6-0202-470a-a915-59f1e2968853": {
     "url": "db://internal/chunks/builtin/internal/alpha-test.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ef4fb7de-9b39-4eeb-9ae8-d292ff94a452": {
     "url": "db://internal/chunks/builtin/internal/embedded-alpha.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "7a49db3a-930e-4ffc-8659-a82141dabebb": {
     "url": "db://internal/chunks/builtin/internal/particle-common.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "df7d02d8-559a-4c02-9aac-3732cfc83d7a": {
     "url": "db://internal/chunks/builtin/internal/particle-trail.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "b4b00c01-eca8-4ae4-a04d-e00bbeb6d0e0": {
     "url": "db://internal/chunks/builtin/internal/particle-vs-gpu.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6e1b48cb-69c8-448c-8055-69ab9793fbab": {
     "url": "db://internal/chunks/builtin/internal/particle-vs-legacy.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "35822e78-bb35-405f-87bd-d42af6ac9ede": {
     "url": "db://internal/chunks/builtin/internal/sprite-common.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4b48672e-e044-4035-9029-13afb50c1aee": {
     "url": "db://internal/chunks/builtin/internal/sprite-texture.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "c3e3500f-370c-4da1-92f9-d0d9fd806bd8": {
     "url": "db://internal/chunks/builtin/uniforms/cc-csm.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "17e8e047-4c5e-412c-85c8-a76a98742f2a": {
     "url": "db://internal/chunks/builtin/uniforms/cc-diffusemap.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "cd94308c-6959-4671-9dcb-6c58342273e2": {
     "url": "db://internal/chunks/builtin/uniforms/cc-environment.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "5e0f5e6e-5008-497f-b223-4e5f1801d8fd": {
     "url": "db://internal/chunks/builtin/uniforms/cc-forward-light.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "1ea907a3-a36e-432a-ae38-af712c77aaad": {
     "url": "db://internal/chunks/builtin/uniforms/cc-global.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "fa1c0cd1-03c6-45dd-8294-bf7a1e21aad4": {
     "url": "db://internal/chunks/builtin/uniforms/cc-light-map.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "21b24bc9-a158-488e-b27c-b98a461fb438": {
     "url": "db://internal/chunks/builtin/uniforms/cc-local-batched.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e835c2d5-a377-4197-bdb8-382037573494": {
     "url": "db://internal/chunks/builtin/uniforms/cc-local.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "94d19070-32c6-4900-a288-2258fda37f29": {
     "url": "db://internal/chunks/builtin/uniforms/cc-morph.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "960cff1c-912a-47d1-a3d9-9a25a9568508": {
     "url": "db://internal/chunks/builtin/uniforms/cc-reflection-probe.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "2c62fe23-f1f4-49f1-a08f-e5e6c650682f": {
     "url": "db://internal/chunks/builtin/uniforms/cc-sh.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e8411010-e411-43ab-8f2e-4f4865dca4cf": {
     "url": "db://internal/chunks/builtin/uniforms/cc-shadow-map.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "69f8ecd8-cdc9-4655-a6ec-d39dacdffc2f": {
     "url": "db://internal/chunks/builtin/uniforms/cc-shadow.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "99488fd6-220b-4d13-9a41-8b9439cd3944": {
     "url": "db://internal/chunks/builtin/uniforms/cc-skinning.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "669458fe-c428-40cd-8575-51607aa8edbc": {
     "url": "db://internal/chunks/builtin/uniforms/cc-world-bound.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "7efbe295-0202-4979-8cda-6cfe35e086cf": {
     "url": "db://internal/chunks/common/color/aces.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "bb213412-2e68-43b3-9de5-73ca332acace": {
     "url": "db://internal/chunks/common/color/gamma.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "077c9168-e907-405b-b7f6-b4d5f68ced4a": {
     "url": "db://internal/chunks/common/color/tone-mapping.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "73866dd2-eaf5-40af-a061-1b9d38782204": {
     "url": "db://internal/chunks/common/data/packing.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e3e5d086-acc9-4dd8-98e8-24ac02f547d5": {
     "url": "db://internal/chunks/common/data/unpack.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "9c973ee8-952a-4ee3-a617-ba6397db6bac": {
     "url": "db://internal/chunks/common/debug/debug-view-define.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "399f5890-dde1-40de-9751-a7aa91a56b93": {
     "url": "db://internal/chunks/common/effect/fog.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "a9f88e4b-6d43-4af4-8a58-f7d918adcb73": {
     "url": "db://internal/chunks/common/effect/special-effects.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4b4d0c0f-1d50-4d50-84e7-226c8d0dbd6f": {
     "url": "db://internal/chunks/common/graph-expression/base.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "077cca29-6f66-4aad-a3a7-4f0a7ecd523f": {
     "url": "db://internal/chunks/common/lighting/attenuation.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "3a85eafd-0fd0-468f-8a2e-0c81493230c7": {
     "url": "db://internal/chunks/common/lighting/brdf.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "5c21fcb9-179d-4081-99f8-b119f1e6176e": {
     "url": "db://internal/chunks/common/lighting/bxdf.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "d360c347-a546-4967-bdd3-30cae323f123": {
     "url": "db://internal/chunks/common/lighting/functions.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "00e591cd-469d-4611-adb9-a5ca965a0552": {
     "url": "db://internal/chunks/common/lighting/light-map.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "a24fb7a1-f7a5-430c-a8b2-e4c516131086": {
     "url": "db://internal/chunks/common/lighting/rect-area-light.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e9d8b3bb-03e4-46b2-be29-ea58fac18c18": {
     "url": "db://internal/chunks/common/math/coordinates.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "9f84c121-c61b-499f-b400-81a5448d6078": {
     "url": "db://internal/chunks/common/math/number.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "41f91fc1-5aec-45dd-91ca-39ab964f8054": {
     "url": "db://internal/chunks/common/math/octahedron-transform.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "0de81d5f-2a3e-467e-bcf5-84f7828edab6": {
     "url": "db://internal/chunks/common/math/transform.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f992af76-5145-4f8e-beae-6d88be403e8e": {
     "url": "db://internal/chunks/common/mesh/material.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "1f9087ef-e3eb-44f2-8520-cfb117e8d618": {
     "url": "db://internal/chunks/common/mesh/vat-animation.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "cac4ba94-f412-4899-83b1-ce035b0c09e0": {
     "url": "db://internal/chunks/common/shadow/native-pcf.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "3931bd87-0a7b-4d2d-a5f1-9544227343a8": {
     "url": "db://internal/chunks/common/texture/cubemap.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "d26f7be9-ac7f-4dfd-88ee-6657dfe3426e": {
     "url": "db://internal/chunks/common/texture/texture-lod.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "47e68d9d-c7b2-4cdf-adf9-faaeff9cb61a": {
     "url": "db://internal/chunks/common/texture/texture-misc.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "2cdcf2a6-42f3-4142-a340-eabfe530ccbf": {
     "url": "db://internal/chunks/legacy/main-functions/general-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4864e2f6-3eb5-4f08-a87a-5c98141cdef4": {
     "url": "db://internal/chunks/legacy/main-functions/outline-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f71444cb-cecf-4692-a310-2a5fdb96b469": {
     "url": "db://internal/chunks/legacy/main-functions/outline-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "be2dc7d9-db45-4d0b-957b-aee1cb81bde0": {
     "url": "db://internal/chunks/lighting-models/data-structures/lighting-intermediate-data.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f5326068-1588-43b4-9f15-c190688fc7c0": {
     "url": "db://internal/chunks/lighting-models/data-structures/lighting-misc-data.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "7646cc74-5fcc-47c4-970b-5958505c17e5": {
     "url": "db://internal/chunks/lighting-models/data-structures/lighting-result.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "9ada82f2-4c4e-433f-8090-e8bfad31fcf2": {
     "url": "db://internal/chunks/lighting-models/default-functions/simple-skin.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "060cd5a2-6634-4c9a-8473-7a5a855f952a": {
     "url": "db://internal/chunks/lighting-models/default-functions/skin.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "eec6f0f1-607d-4613-9285-e5ab22a89e87": {
     "url": "db://internal/chunks/lighting-models/default-functions/standard.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6845eadb-c3d5-4485-9699-de3361cf7aaa": {
     "url": "db://internal/chunks/lighting-models/default-functions/toon.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e0e29596-7cc0-45b0-80bc-5193f81e818f": {
     "url": "db://internal/chunks/lighting-models/includes/common.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "cc12f5ac-3dcf-4455-aea9-b9be2dd9071e": {
     "url": "db://internal/chunks/lighting-models/includes/standard.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "2710ad01-b6c3-4048-b5d9-b3b69cec3e94": {
     "url": "db://internal/chunks/lighting-models/includes/toon.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "675a16ec-c6a0-44e9-b6d8-d973f74a85da": {
     "url": "db://internal/chunks/lighting-models/includes/unlit.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "41c84281-f2e7-43e2-88bd-6ffcaf1daf5a": {
     "url": "db://internal/chunks/lighting-models/lighting-flow/common-flow.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "3341ca78-d727-4eba-9b91-1d7fa9121fb8": {
     "url": "db://internal/chunks/lighting-models/lighting-flow/unlit-flow.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "5e057755-d68b-41d1-b089-ed7f7f65f2b8": {
     "url": "db://internal/chunks/lighting-models/model-functions/standard-common.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4c24618b-1e1d-40e4-883a-cd3fd2304233": {
     "url": "db://internal/chunks/lighting-models/model-functions/standard.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "9276cd2c-6001-4f89-b024-f53f63628527": {
     "url": "db://internal/chunks/lighting-models/model-functions/toon.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ec870cfb-9c88-4f70-929a-ae540a33075b": {
     "url": "db://internal/chunks/shading-entries/data-structures/fs-input.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f3454fd7-28d9-48dd-a761-ebc8e26834ed": {
     "url": "db://internal/chunks/shading-entries/data-structures/vs-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "65084d4a-ae7c-4ca9-8448-f4cd405144b7": {
     "url": "db://internal/chunks/shading-entries/data-structures/vs-input.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "45e6b403-a354-48de-a1e1-e59238bd30b1": {
     "url": "db://internal/chunks/shading-entries/data-structures/vs-intermediate.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "513eb9a6-0193-4ab1-a7da-2ab087936caa": {
     "url": "db://internal/chunks/shading-entries/data-structures/vs-output.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "29b8aed8-f4da-471e-a036-4fffc28868f3": {
     "url": "db://internal/chunks/surfaces/data-structures/standard.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "7ac0dc35-81bc-4b7c-9701-a401747deccf": {
     "url": "db://internal/chunks/surfaces/data-structures/toon.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "0e7af3e2-5ab1-403e-93be-066937593e97": {
     "url": "db://internal/chunks/surfaces/data-structures/unlit.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "b3d7cc71-db0a-4f76-a2e1-c145c679180f": {
     "url": "db://internal/chunks/surfaces/default-functions/common-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4512fb76-1713-488d-a5f8-af558805b9f2": {
     "url": "db://internal/chunks/surfaces/default-functions/skin.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "57b9c877-9855-47c0-bb6f-da3a2c19414e": {
     "url": "db://internal/chunks/surfaces/default-functions/standard-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "3804c73c-5c8d-42cf-8382-6b64ab2ea7bc": {
     "url": "db://internal/chunks/surfaces/default-functions/toon-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "18379fcf-c81c-44d5-a042-9951ddf18a83": {
     "url": "db://internal/chunks/surfaces/default-functions/unlit-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "5fb14bc4-12ef-4b8f-b2d2-e0a7df233e31": {
     "url": "db://internal/chunks/surfaces/effect-macros/common-macros.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "cf7093cf-f823-42e0-b8e5-837ab49b6cc6": {
     "url": "db://internal/chunks/surfaces/effect-macros/render-planar-shadow.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "f66020b7-1a8a-424a-abf4-a8cbe80e410f": {
     "url": "db://internal/chunks/surfaces/effect-macros/render-to-shadowmap.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "2f746ff4-a6d3-41ec-bcd7-52c8283f3a57": {
     "url": "db://internal/chunks/surfaces/effect-macros/silhouette-edge.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "dc6e17a4-b3b4-4316-8f1e-c925b6fab67c": {
     "url": "db://internal/chunks/surfaces/effect-macros/sky.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "1de87047-07ab-491a-b418-588ff145eaec": {
     "url": "db://internal/chunks/surfaces/effect-macros/terrain.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6f8da970-5221-4a6f-8402-4062ebff14e3": {
     "url": "db://internal/chunks/surfaces/effect-macros/unlit.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "a6451dbc-fc4c-4a10-84f5-072c6e982fa5": {
     "url": "db://internal/chunks/surfaces/includes/common-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "c66380b2-694f-40bd-afd8-91a2e58d904d": {
     "url": "db://internal/chunks/surfaces/includes/common-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "0d0afa06-80d6-45b8-9fa6-6f6ad947c00b": {
     "url": "db://internal/chunks/surfaces/includes/standard-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "698b9da6-3f0e-4113-8b1c-5ebc82e3ab3d": {
     "url": "db://internal/chunks/surfaces/includes/standard-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "5a2c165c-7d8d-4ed5-9142-52f895dee13c": {
     "url": "db://internal/chunks/surfaces/includes/toon-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ef0e1f2a-454f-4613-959c-3d9da0cae4f8": {
     "url": "db://internal/chunks/surfaces/includes/toon-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e4d97588-2b17-4da3-ae03-6bdc37e0ef5e": {
     "url": "db://internal/chunks/surfaces/includes/unlit-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e1feba3c-c7a2-4208-9c1f-732b7e46abd4": {
     "url": "db://internal/chunks/surfaces/module-functions/common-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "30961f82-b8ef-4d3b-a9e5-944bb5e103f1": {
     "url": "db://internal/chunks/surfaces/module-functions/debug-view.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6853f548-fd1c-4a96-94f3-ba6981fbefd4": {
     "url": "db://internal/chunks/surfaces/module-functions/standard-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "218130cc-7167-4535-b6b8-99807138bb39": {
     "url": "db://internal/chunks/surfaces/module-functions/toon-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "36dbbf58-7b56-4a32-8ad8-314cf56cd818": {
     "url": "db://internal/chunks/surfaces/module-functions/unlit-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "1d7d5670-83c4-4dab-acf3-edb7ae758881": {
     "url": "db://internal/chunks/shading-entries/main-functions/misc/silhouette-edge-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "e25e8368-0f16-4322-981e-8b7eebc97afb": {
     "url": "db://internal/chunks/shading-entries/main-functions/misc/silhouette-edge-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6a27185f-415d-419c-95b0-85337e21eff9": {
     "url": "db://internal/chunks/shading-entries/main-functions/misc/sky-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "070d960d-b2b5-437c-99da-0aeb502f7273": {
     "url": "db://internal/chunks/shading-entries/main-functions/misc/sky-vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "11b66af3-c63e-4cce-b1d5-a7dae06cd0b7": {
     "url": "db://internal/chunks/shading-entries/main-functions/render-planar-shadow/fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "27506e0f-ef56-42bd-8ea1-3df805f2f32a": {
     "url": "db://internal/chunks/shading-entries/main-functions/render-planar-shadow/vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ea587cc9-8792-4693-a555-0c5787ce7d89": {
     "url": "db://internal/chunks/shading-entries/main-functions/render-to-reflectmap/fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "52b875e1-87c0-4dc5-a3f7-ce32cb4d93c6": {
     "url": "db://internal/chunks/shading-entries/main-functions/render-to-scene/fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "4306c0df-b6d6-4733-8a45-c85907f94d29": {
     "url": "db://internal/chunks/shading-entries/main-functions/render-to-scene/vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "a734c67a-3ce2-4978-bf57-080d1dfbbb43": {
     "url": "db://internal/chunks/shading-entries/main-functions/render-to-shadowmap/fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "7a668e36-d75e-488d-b47a-52591e07151d": {
     "url": "db://internal/chunks/shading-entries/main-functions/render-to-shadowmap/vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "19347765-9ff3-473d-ad16-612beadc84a1": {
     "url": "db://internal/effects/pipeline/post-process/chunks/depth.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "ca48a673-e711-4da7-bcf8-42b9134860ea": {
     "url": "db://internal/effects/pipeline/post-process/chunks/fsr.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "3e2d4ff7-c690-442a-9404-4e0499c1cfa8": {
     "url": "db://internal/effects/pipeline/post-process/chunks/hbao.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "5b91050f-0d35-4321-90a0-de67ce3e2f2e": {
     "url": "db://internal/effects/pipeline/post-process/chunks/vs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "6ab34294-1b34-4fd0-8148-1e5c6aad0156": {
     "url": "db://internal/effects/pipeline/post-process/chunks/vs1.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "1101cf65-cc90-486b-b6a5-29ae060e01c7": {
     "url": "db://internal/chunks/shading-entries/main-functions/render-to-scene/pipeline/deferred-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "349a2be0-c8d3-420c-9dd1-bf86e01a7055": {
     "url": "db://internal/chunks/shading-entries/main-functions/render-to-scene/pipeline/forward-fs.chunk",
-    "value": {},
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   },
   "fe0128c2-5496-4330-880a-cfee413aabf2": {
