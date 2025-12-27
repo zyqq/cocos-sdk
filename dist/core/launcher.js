@@ -146,9 +146,45 @@ class Launcher {
         });
     }
     async close() {
+        // 停止场景进程
+        try {
+            const { sceneWorker } = await Promise.resolve().then(() => __importStar(require('./scene/main-process/scene-worker')));
+            await sceneWorker.stop();
+        } catch (e) {
+            console.warn('stop scene worker failed:', e.message);
+        }
+        // 重置资源配置
+        try {
+            const assetConfig = await Promise.resolve().then(() => __importStar(require('./assets/asset-config')));
+            if (assetConfig.default && assetConfig.default.reset) {
+                assetConfig.default.reset();
+            }
+        } catch (e) {
+            console.warn('reset asset config failed:', e.message);
+        }
+        // 清理配置注册表
+        try {
+            const { configurationRegistry } = await Promise.resolve().then(() => __importStar(require('./configuration')));
+            const instances = configurationRegistry.getInstances();
+            const moduleNames = Object.keys(instances);
+            for (const moduleName of moduleNames) {
+                await configurationRegistry.unregister(moduleName);
+            }
+        } catch (e) {
+            console.warn('clear configuration registry failed:', e.message);
+        }
+        // 清理协议注册
+        try {
+            utils_1.default.Path.unregister('project');
+        } catch (e) {
+            console.warn('unregister protocol failed:', e.message);
+        }
         // 保存项目配置
         const { default: Project } = await Promise.resolve().then(() => __importStar(require('./project')));
         await Project.close();
+        // 重置 Launcher 状态
+        this._init = false;
+        this._import = false;
         // ----- TODO 可能有的更多其他模块的保存销毁操作 ----
     }
 }

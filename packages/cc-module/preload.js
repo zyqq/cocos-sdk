@@ -42,13 +42,22 @@ const loader_1 = require("./loader");
 const sharp_1 = __importDefault(require("sharp"));
 let hasPreload = false;
 /**
+ * 重置预加载状态，允许重新加载引擎（用于项目切换）
+ */
+function resetPreload() {
+    hasPreload = false;
+}
+exports.resetPreload = resetPreload;
+/**
  * 初始化引擎加载器。预先引擎模块，并将其映射为在编辑器内可用的 CommonJS 模块。
  * @param options 选项。
  */
 async function preload(options) {
     try {
         if (hasPreload) {
-            throw new Error('You can only preload engine once.');
+            // 已预加载过，跳过重复加载
+            console.warn('Engine already preloaded, skipping...');
+            return;
         }
         hasPreload = true;
         // @ts-ignore

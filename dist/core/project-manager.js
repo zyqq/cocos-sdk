@@ -62,13 +62,19 @@ class ProjectManager {
      * @param path
      */
     async open(path) {
+        // 如果已有项目打开，先关闭
+        if (this._currentLauncher) {
+            await this.close();
+        }
         const { default: Launcher } = await Promise.resolve().then(() => __importStar(require('./launcher')));
         const projectLauncher = new Launcher(path);
         await projectLauncher.startup();
+        this._currentLauncher = projectLauncher;
     }
     async close() {
         if (!this._currentLauncher) {
-            throw new Error('No project is open');
+            console.warn('No project is open, skip close');
+            return;
         }
         await this._currentLauncher.close();
         this._currentLauncher = null;

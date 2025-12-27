@@ -1,0 +1,9 @@
+2025-12-27 22:59:22 | INFO     | seedream_mcp.utils.logging:setup_logging:97 - 日志系统初始化完成，级别: INFO
+2025-12-27 22:59:22 | INFO     | seedream_mcp.server:cli_main:321 - Seedream MCP 启动: %s (version %s)
+2025-12-27 22:59:22 | INFO     | logging:callHandlers:1706 - Processing request of type ListToolsRequest
+2025-12-27 23:01:01 | INFO     | seedream_mcp.utils.logging:setup_logging:97 - 日志系统初始化完成，级别: INFO
+2025-12-27 23:01:01 | INFO     | seedream_mcp.server:cli_main:321 - Seedream MCP 启动: %s (version %s)
+2025-12-27 23:01:01 | INFO     | logging:callHandlers:1706 - Processing request of type ListToolsRequest
+2025-12-27 23:09:02 | INFO     | seedream_mcp.utils.logging:setup_logging:97 - 日志系统初始化完成，级别: INFO
+2025-12-27 23:09:02 | INFO     | seedream_mcp.server:cli_main:321 - Seedream MCP 启动: %s (version %s)
+2025-12-27 23:09:02 | INFO     | logging:callHandlers:1706 - Processing request of type ListToolsRequest
