@@ -617,6 +617,30 @@ class AssetDBManager extends events_1.default {
         }, 2000 * 60);
         return this.waitPausePromiseTask;
     }
+    /**
+     * 重置 AssetDBManager 状态，用于项目切换
+     */
+    reset() {
+        this.assetDBMap = {};
+        this.globalInternalLibrary = false;
+        this.hasPause = false;
+        this.startPause = false;
+        this.ready = false;
+        this.waitPauseHandle = undefined;
+        this.waitPausePromiseTask = undefined;
+        this.state = 'free';
+        this.assetDBInfo = {};
+        this.waitingTaskQueue = [];
+        this.waitingRefreshAsset = [];
+        this.autoRefreshTimer = undefined;
+        this.reimportCheck = false;
+        this.assetBusyTask = new Set();
+        AssetDBManager.useCache = false;
+        AssetDBManager.libraryRoot = undefined;
+        AssetDBManager.tempRoot = undefined;
+        this.removeAllListeners();
+        console.log('[AssetDBManager] reset completed');
+    }
 }
 const assetDBManager = new AssetDBManager();
 exports.default = assetDBManager;

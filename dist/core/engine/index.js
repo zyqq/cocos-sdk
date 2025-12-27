@@ -381,6 +381,15 @@ class EngineManager {
     queryModuleConfig() {
         return this.moduleConfigCache;
     }
+    /**
+     * 重置 Engine 状态，用于项目切换
+     */
+    reset() {
+        this._init = false;
+        this._config = this.defaultConfig;
+        this._configInstance = undefined;
+        console.log('[Engine] reset completed');
+    }
 }
 const Engine = new EngineManager();
 exports.Engine = Engine;

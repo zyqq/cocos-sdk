@@ -179,13 +179,40 @@ class Launcher {
         } catch (e) {
             console.warn('unregister protocol failed:', e.message);
         }
+        // 重置 ScriptManager (包括 PackerDriver)
+        try {
+            const scripting = await Promise.resolve().then(() => __importStar(require('./scripting')));
+            if (scripting.default && scripting.default.reset) {
+                scripting.default.reset();
+            }
+        } catch (e) {
+            console.warn('reset scripting failed:', e.message);
+        }
+        // 重置 Engine
+        try {
+            const { Engine } = await Promise.resolve().then(() => __importStar(require('./engine')));
+            if (Engine && Engine.reset) {
+                Engine.reset();
+            }
+        } catch (e) {
+            console.warn('reset engine failed:', e.message);
+        }
+        // 重置 AssetDBManager
+        try {
+            const { assetDBManager } = await Promise.resolve().then(() => __importStar(require('./assets')));
+            if (assetDBManager && assetDBManager.reset) {
+                assetDBManager.reset();
+            }
+        } catch (e) {
+            console.warn('reset assetDBManager failed:', e.message);
+        }
         // 保存项目配置
         const { default: Project } = await Promise.resolve().then(() => __importStar(require('./project')));
         await Project.close();
         // 重置 Launcher 状态
         this._init = false;
         this._import = false;
-        // ----- TODO 可能有的更多其他模块的保存销毁操作 ----
+        console.log('[Launcher] close completed, all modules reset');
     }
 }
 exports.default = Launcher;

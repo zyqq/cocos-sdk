@@ -81,6 +81,19 @@ class ScriptManager {
     off(type, listener) { return event_emitter_1.eventEmitter.off(type, listener); }
     once(type, listener) { return event_emitter_1.eventEmitter.once(type, listener); }
     _initialized = false;
+    /**
+     * 重置 ScriptManager 状态，用于项目切换
+     */
+    reset() {
+        this._initialized = false;
+        this._pendingCompileTimer = null;
+        this._pendingCompileTaskId = null;
+        // 重置 executor
+        executor = null;
+        // 重置 PackerDriver 单例
+        packer_driver_1.PackerDriver.reset();
+        console.log('[ScriptManager] reset completed');
+    }
     _pendingCompileTimer = null;
     _pendingCompileTaskId = null;
     /**

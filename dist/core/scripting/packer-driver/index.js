@@ -73,6 +73,17 @@ class PackerDriver {
         return PackerDriver._instance;
     }
     /**
+     * 重置 PackerDriver 单例，用于项目切换
+     */
+    static reset() {
+        if (PackerDriver._instance) {
+            PackerDriver._instance.languageService = null;
+        }
+        PackerDriver._instance = null;
+        PackerDriver._cceModuleMap = null;
+        console.log('[PackerDriver] reset completed');
+    }
+    /**
      * 创建 Packer 驱动器。
      */
     static async create(projectPath, engineTsPath) {
