@@ -53,8 +53,9 @@ const decorator_1 = require("../decorator/decorator");
 const schema_base_1 = require("../base/schema-base");
 const zod_1 = __importDefault(require("zod"));
 class ProjectApi {
-    //todo: 实现关闭项目的功能，目前启动 mcp 会默认打开项目
-    // @tool('project-open')
+    /**
+     * 打开 Cocos Creator 项目
+     */
     async open(projectPath) {
         let code = schema_base_1.COMMON_STATUS.SUCCESS;
         try {
@@ -70,8 +71,9 @@ class ProjectApi {
             data: code === schema_base_1.COMMON_STATUS.SUCCESS
         };
     }
-    //todo: 实现关闭项目的功能，目前启动 mcp 会默认打开项目
-    // @tool('project-close')
+    /**
+     * 关闭当前 Cocos Creator 项目
+     */
     async close() {
         let code = schema_base_1.COMMON_STATUS.SUCCESS;
         try {
@@ -90,8 +92,9 @@ class ProjectApi {
 }
 exports.ProjectApi = ProjectApi;
 __decorate([
+    (0, decorator_1.tool)('project-open'),
     (0, decorator_1.title)('打开 Cocos Creator 项目'),
-    (0, decorator_1.description)('打开指定路径的 Cocos Creator 项目，初始化项目环境并加载项目配置。项目路径必须是绝对路径，指向包含 project.json 的项目根目录。成功打开后可以进行后续的资源管理、构建等操作。'),
+    (0, decorator_1.description)('打开指定路径的 Cocos Creator 项目，初始化项目环境并加载项目配置。项目路径必须是绝对路径，指向包含 assets 目录的项目根目录。成功打开后可以进行后续的资源管理、构建等操作。在无项目模式下启动 MCP Server 后，必须先调用此工具打开项目才能使用其他功能。'),
     (0, decorator_1.result)(zod_1.default.boolean().describe('项目打开结果，true 表示成功，false 表示失败')),
     __param(0, (0, decorator_1.param)(schema_base_1.SchemaProjectPath)),
     __metadata("design:type", Function),
@@ -99,6 +102,7 @@ __decorate([
     __metadata("design:returntype", Promise)
 ], ProjectApi.prototype, "open", null);
 __decorate([
+    (0, decorator_1.tool)('project-close'),
     (0, decorator_1.title)('关闭当前 Cocos Creator 项目'),
     (0, decorator_1.description)('关闭当前打开的 Cocos Creator 项目，清理项目相关的内存状态和资源。关闭后需要重新打开项目才能进行后续操作。建议在完成所有项目操作后调用此方法释放资源。'),
     (0, decorator_1.result)(zod_1.default.boolean().describe('项目关闭结果，true 表示成功，false 表示失败')),
